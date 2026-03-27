@@ -1,0 +1,13 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  As a logged-in mobile user
+  I want to browse products and manage my cart
+  So that I can purchase items","9","Add single product to cart","","Fri Mar 27 21:11:21 UTC 2026","skipped","Fri Mar 27 21:11:21 UTC 2026","","Mobile Product Catalogue","Add single product to cart",""
+"  As a logged-in mobile user
+  I want to browse products and manage my cart
+  So that I can purchase items","10","View cart after adding product","","Fri Mar 27 21:11:21 UTC 2026","skipped","Fri Mar 27 21:11:21 UTC 2026","","Mobile Product Catalogue","View cart after adding product",""
+"  As a mobile app user
+  I want to authenticate with valid credentials
+  So that I can browse the product catalogue","12","Successful login with standard user","","Fri Mar 27 21:11:21 UTC 2026","skipped","Fri Mar 27 21:11:21 UTC 2026","","Mobile App Login — Sauce Labs Demo App","Successful login with standard user",""
+"  As a logged-in mobile user
+  I want to browse products and manage my cart
+  So that I can purchase items","10","Products screen shows all products","","Fri Mar 27 21:11:21 UTC 2026","skipped","Fri Mar 27 21:11:21 UTC 2026","","Mobile Product Catalogue","Products screen shows all products",""
