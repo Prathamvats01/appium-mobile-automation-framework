@@ -1,0 +1,41 @@
+# Build outputs
+target/
+*.class
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Reports & artefacts (generated — not committed)
+reports/
+allure-results/
+allure-report/
+target/allure-results/
+target/extent-reports/
+target/cucumber-reports/
+target/screenshots/
+target/screen-recordings/
+target/logs/
+
+# Secrets
+.env
+*.env
+cloud.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (Appium server)
+node_modules/
+package-lock.json
